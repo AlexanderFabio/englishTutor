@@ -1,0 +1,35 @@
+{
+    "name": "Alexander",
+    "level": "A2",
+    "goals": [
+        "Conversação",
+        "Entrevistas"
+    ],
+    "difficulties": [
+        "Phrasal Verbs"
+    ],
+    "learned_words": [
+        "although",
+        "however",
+        "right",
+        "wanna",
+        "learn",
+        "words",
+        "great",
+        "panela",
+        "press"
+    ],
+    "mistakes": [
+        {
+            "word": "went",
+            "times": 3
+        },
+        {
+            "word": {
+                "word": "went",
+                "times": 3
+            },
+            "times": 1
+        }
+    ]
+}
